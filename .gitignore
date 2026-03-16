@@ -144,3 +144,10 @@ vite.config.ts.timestamp-*
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+.pw/
+.env
