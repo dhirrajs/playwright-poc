@@ -26,6 +26,7 @@ services/gmailService.ts
 utils/emailParser.ts
 playwright.config.ts
 
+“If env vars aren’t configured, the E2E test is skipped by design.”
 
 ## Setup
 ### Install dependencies
